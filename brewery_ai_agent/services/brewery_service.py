@@ -15,7 +15,9 @@ class BreweryService:
             brewery = {}
             brewery["id"] = d["id"]
             brewery["name"] = d["name"]
+            brewery["city"] = d["city"]
             result.append(brewery)
+        return result
         
     def getBrewery(self, id : str):
         data = self.client.getCall(f"breweries/{id}")
